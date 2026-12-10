@@ -1,0 +1,22 @@
+/* ===================================
+   RLD ENSEMBLE — RELATOS DE LA OTRA HONDURAS
+   Se carga DESPUÉS de cronicas-style.css y tambor-style.css.
+   Solo fija los acentos de cada obra.
+   =================================== */
+
+:root {
+  --arboles:  #3f5e3a;   /* Árboles y Pañuelos — verde acacia */
+  --visitors: #2f4a6b;   /* The Visitors — azul nocturno */
+  --accent:   #3f5e3a;
+  --accent2:  #6f8f4e;
+  --ocre:     #3f5e3a;
+  --ocre2:    #6f8f4e;
+}
+
+body.theme-arboles  { --accent: #3f5e3a; --ocre: #3f5e3a; --accent2: #6f8f4e; --ocre2: #6f8f4e; }
+body.theme-visitors { --accent: #2f4a6b; --ocre: #2f4a6b; --accent2: #5577a0; --ocre2: #5577a0; }
+
+/* Portadas de versión en formato ancho 16:9 (solo en este proyecto) */
+.version-cover, .tri-img { aspect-ratio: 16 / 9; }
+.trilogy { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 860px) { .trilogy { grid-template-columns: 1fr; } }
