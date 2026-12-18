@@ -1,0 +1,1657 @@
+{
+ "base": "https://ricardoleoneldominguez-hub.github.io/",
+ "albumes": [
+  {
+   "id": "A1",
+   "proyecto": "Assorted Minds",
+   "titulo": "Echoes & Farewells",
+   "version": "",
+   "portada": "/reproductor/img/A1.webp",
+   "pagina": "/echoes-farewells.html",
+   "spotify": "https://open.spotify.com/album/6bgQAHwC6tvk7hPgFJQD5w",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "ECHOES OF SORROW",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T01_ECHOES_OF_SORROW.html",
+     "audio": "RLD-audio-AM/A1/A1_T01_ECHOES_OF_SORROW.mp3",
+     "dur": 217
+    },
+    {
+     "n": 2,
+     "titulo": "ECHOES OF GOODBYE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T02_ECHOES_OF_GOODBYE.html",
+     "audio": "RLD-audio-AM/A1/A1_T02_ECHOES_OF_GOODBYE.mp3",
+     "dur": 131
+    },
+    {
+     "n": 3,
+     "titulo": "GENTLE ECHOES OF FAREWELL",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T03_GENTLE_ECHOES_OF_FAREWELL.html",
+     "audio": "RLD-audio-AM/A1/A1_T03_GENTLE_ECHOES_OF_FAREWELL.mp3",
+     "dur": 131
+    },
+    {
+     "n": 4,
+     "titulo": "THE ECHOES OF MY SOUND",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T04_THE_ECHOES_OF_MY_SOUND.html",
+     "audio": "RLD-audio-AM/A1/A1_T04_THE_ECHOES_OF_MY_SOUND.mp3",
+     "dur": 164
+    },
+    {
+     "n": 5,
+     "titulo": "I AM LOSING YOU",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T05_I_AM_LOSING_YOU.html",
+     "audio": "RLD-audio-AM/A1/A1_T05_I_AM_LOSING_YOU.mp3",
+     "dur": 232
+    },
+    {
+     "n": 6,
+     "titulo": "TIME TO WALK AWAY",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T06_TIME_TO_WALK_AWAY.html",
+     "audio": "RLD-audio-AM/A1/A1_T06_TIME_TO_WALK_AWAY.mp3",
+     "dur": 267
+    },
+    {
+     "n": 7,
+     "titulo": "AFTER THE PAIN",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T07_AFTER_THE_PAIN.html",
+     "audio": "RLD-audio-AM/A1/A1_T07_AFTER_THE_PAIN.mp3",
+     "dur": 307
+    },
+    {
+     "n": 8,
+     "titulo": "DESPUÉS DEL DOLOR",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T08_DESPUES_DEL_DOLOR.html",
+     "audio": "RLD-audio-AM/A1/A1_T08_DESPUES_DEL_DOLOR.mp3",
+     "dur": 262
+    },
+    {
+     "n": 9,
+     "titulo": "WHAT REMAINS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T09_WHAT_REMAINS.html",
+     "audio": "RLD-audio-AM/A1/A1_T09_WHAT_REMAINS.mp3",
+     "dur": 193
+    },
+    {
+     "n": 10,
+     "titulo": "EMPTY SPACE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A1_T10_EMPTY_SPACE.html",
+     "audio": "RLD-audio-AM/A1/A1_T10_EMPTY_SPACE.mp3",
+     "dur": 198
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "proyecto": "Assorted Minds",
+   "titulo": "Cosmic Nights",
+   "version": "",
+   "portada": "/reproductor/img/A2.webp",
+   "pagina": "/cosmic-nights.html",
+   "spotify": "https://open.spotify.com/album/5EpeDWM6UiKQ0QKMtY02lT",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "TWILIGHT",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T01_2_TWILIGHT.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "UNDER THE CITY LIGHTS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T02_UNDER_THE_CITY_LIGHTS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "COSMIC CABARET",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T03_COSMIC_CABARET.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "TANGO IN NEON",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T04_TANGO_IN_NEON.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "STILL GRINDING THROUGH NIGHT'S DEMONS (Clean)",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T05_STILL_GRINDING_CLEAN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "STILL GRINDING THROUGH NIGHT'S DEMONS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T06_STILL_GRINDING_THROUGH_NIGHTS_DEMONS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "WHILE WE WERE SLEEPING",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T07_WHILE_WE_WERE_SLEEPING.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "CYMBALINE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T08_CYMBALINE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "CARAVAN COLOR",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T09_CARAVAN_COLOR.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "A BRILLIANT SHADE OF…",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A2_T10_A_BRILLIANT_SHADE_OF_UNCERTAINTY.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "A3",
+   "proyecto": "Assorted Minds",
+   "titulo": "Inner Landscapes",
+   "version": "",
+   "portada": "/reproductor/img/A3.webp",
+   "pagina": "/inner-landscapes.html",
+   "spotify": "https://open.spotify.com/album/1x4FxOolUWhLOTh2QIeTxO",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "MIND MISSION",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T01_MIND_MISSION.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "INNER WEATHER",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T02_INNER_WEATHER.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "PERSISTENT PATTERNS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T03_PERSISTENT_PATTERNS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "CHOICES",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T04_CHOICES.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "MEANINGLESS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T05_MEANINGLESS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "STRANGER IN MY OWN LAND",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T06_STRANGER_IN_MY_OWN_LAND.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "FOR THE SILENT VOICE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T07_FOR_THE_SILENT_VOICE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "SOMETHING DEEPER FROM THE PAST",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T08_SOMETHING_DEEPER_THAN_THE_PAST.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "MAKE THE HUMANS GREAT AGAIN!",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T09_MAKE_HUMANS_GREAT_AGAIN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "DAYS AROUND YOU",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A3_T10_DAYS_AROUND_YOU.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "proyecto": "Assorted Minds",
+   "titulo": "New Horizons",
+   "version": "",
+   "portada": "/reproductor/img/A4.webp",
+   "pagina": "/horizons.html",
+   "spotify": "https://open.spotify.com/album/7CrTtG9OorPVfMK9eM5liK",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "NEW SKY",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T01_NEW_SKY.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "YOUR DAYS AGAIN",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T02_YOUR_DAYS_AGAIN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "THE MUSIC IN YOUR EYES",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T03_THE_MUSIC_IN_YOUR_EYES.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "SUMMER RAIN PERFUME",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T04_SUMMER_RAIN_PERFUME.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "A LITTLE BIT MORE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T05_A_LITTLE_BIT_OF_SUGAR.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "SOLO UN POCO MÁS",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T06_UN_POCO_DE_AZUCAR.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "UNINSPIRED",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T07_UNINSPIRED.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "TEOTLAC CITLALI (ESTRELLA DE LA TARDE)",
+     "idioma": "NÁHUATL",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T08_TEOTLAC_CITLALI_ESTRELLA_DE_LA_TARDE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "EN LOS CRISTALES DEL TIEMPO, VEO",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T09_EN_LOS_CRISTALES_DEL_TIEMPO_VEO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "SUSPENDED TWILIGHT",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A4_T10_SUSPENDED_TWILIGHT_PENUMBRA.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "proyecto": "Assorted Minds",
+   "titulo": "Pictures & Walls",
+   "version": "",
+   "portada": "/reproductor/img/A5.webp",
+   "pagina": "/pictures-and-walls.html",
+   "spotify": "https://open.spotify.com/album/7wuFgdNH669VahhdcYsVSx",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "RECIPE FOR CHAOS",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T01_RECIPE_FOR_CHAOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "LIKE YOU ALWAYS BEEN",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T02_LIKE_YOU_ALWAYS_BEEN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "AUTUMN ROAD",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T03_AUTUMN_ROAD.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "I LEFT MY HOUSE WITH A WET BRAIN",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T04_I_LEFT_MY_HOUSE_WITH_A_WET_BRAIN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "SHARP AND FALSE AND GRAY",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T05_SHARP_AND_FALSE_AND_GREY.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "TOGETHER ALONE",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T06_TOGETHER_ALONE_CAFETERIA_DE_ORANGE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "PAINTED NOT EMPTY",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T07_PAINTED_NOT_EMPTY_PINTADA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "HOLLOW ECHOES",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T08_HOLLOW_ECHO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "MAZE 22",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T09_MAZE_22.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "MONOLIGHT",
+     "idioma": "EN",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/RLDAM-lirics/A5_T10_MONOLIGHT.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "CA1",
+   "proyecto": "Crónicas del Anáhuac",
+   "titulo": "Anáhuac",
+   "version": "",
+   "portada": "/thumbs/ca-anahuac.jpg",
+   "pagina": "/cronicas-del-anahuac/anahuac.html",
+   "spotify": "https://open.spotify.com/album/3tTRRw14AqsdBr2xjr1QDD",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Anáhuac Ikal",
+     "idioma": "Mixto",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T01_ANAHUAC_IKAL.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Atitlan Ikal Alux",
+     "idioma": "Tz'utujil",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T02_ATITLAN_IKAL_ALUX.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "El Viejo: Río y Piedra",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T03_EL_VIEJO_RIO_Y_PIEDRA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Hasta la Última Nota",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T04_HASTA_LA_ULTIMA_NOTA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Entre Dos Reinos",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T05_ENTRE_DOS_REINOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Septiembre",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T06_SEPTIEMBRE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "Teotlac Citlali",
+     "idioma": "Nahuatl",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T07_TEOTLAC_CITLALI.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Estrella de la Tarde",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T08_ESTRELLA_DE_LA_TARDE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "Lo que el Tiempo Guarda",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T09_LO_QUE_EL_TIEMPO_GUARDA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Los Hijos del Viento",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T10_LOS_HIJOS_DEL_VIENTO.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "CA2",
+   "proyecto": "Crónicas del Anáhuac",
+   "titulo": "Duendes y Brujas",
+   "version": "",
+   "portada": "/thumbs/ca-duendes-y-brujas.jpg",
+   "pagina": "/cronicas-del-anahuac/duendes-y-brujas.html",
+   "spotify": "https://open.spotify.com/album/2Ghl6ouOj7QFWYTff0Jqx7",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Bruja de Garage Tango",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T01_BRUJA_DE_GARAGE_TANGO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Mi Amigo el Duende",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T02_MI_AMIGO_EL_DUENDE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Mis Ángeles y mis Demonios",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T03_MIS_ANGELES_Y_DEMONIOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "La Noche al Fin...",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T04_LA_NOCHE_AL_FIN.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "La Ninfa, el Duende y Yo",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T05_LA_NINFA_EL_DUENDE_Y_YO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Donde el Musgo Crece",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T06_DONDE_EL_MUSGO_CRECE.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "CA3",
+   "proyecto": "Crónicas del Anáhuac",
+   "titulo": "Cuentos de Piratas",
+   "version": "",
+   "portada": "/thumbs/ca-cuentos-de-piratas.jpg",
+   "pagina": "/cronicas-del-anahuac/cuentos-de-piratas.html",
+   "spotify": "https://open.spotify.com/album/1itr1F4MSbaoeiVl6zTbbQ",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "El Último Refugio (Capitanes de la Tormenta)",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T01_EL_ULTIMO_REFUGIO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Horizontes Desconocidos",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T02_HORIZONTES_DESCONOCIDOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Lluvia",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T03_LLUVIA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Mas Mundos Nuevos",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T04_MAS_MUNDOS_NUEVOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Navegante",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T05_NAVEGANTE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Afuera",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T06_AFUERA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "Jardín de Gente",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T07_JARDIN_DE_GENTE.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "CA4",
+   "proyecto": "Crónicas del Anáhuac",
+   "titulo": "Trova Suburbana I",
+   "version": "",
+   "portada": "/thumbs/ca-trova-suburbana-1.jpg",
+   "pagina": "/cronicas-del-anahuac/trova-suburbana-vol1.html",
+   "spotify": "https://open.spotify.com/album/6BLhYQiwcEqGq5salXcWag",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Cafetería Zona 1",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T01_CAFETERIA_ZONA_1.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Catedral",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T02_CATEDRAL.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Cenizas",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T03_CENIZAS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Desde el Principio",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T04_DESDE_EL_PRINCIPIO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "La Tristeza",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T05_LA_TRISTEZA.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Enigmas",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T06_ENIGMAS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "Espirales",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T07_ESPIRALES.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Madrugadas (La Hora del Silencio)",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T08_MADRUGADAS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "Mesa, Polvo, Calle",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T09_MESA_POLVO_CALLE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Acorde Menor",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T10_ACORDE_MENOR.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "CA5",
+   "proyecto": "Crónicas del Anáhuac",
+   "titulo": "Trova Suburbana II",
+   "version": "",
+   "portada": "/thumbs/ca-trova-suburbana-2.jpg",
+   "pagina": "/cronicas-del-anahuac/trova-suburbana-vol2.html",
+   "spotify": "https://open.spotify.com/album/1YSv04iHizl0BW14ftjWWd",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Un Poco de Todo",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T01_UN_POCO_DE_TODO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Sueños de Prozac",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T02_SUENOS_DE_PROZAC.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Mis Sombras y mi Luz",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T03_MIS_SOMBRAS_Y_MI_LUZ.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Tinta Invisible",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T04_TINTA_INVISIBLE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Tengo que Dejarte",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T05_TENGO_QUE_DEJARTE.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Vidrios y Espejos",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T06_VIDRIOS_Y_ESPEJOS.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "Vuelvo al Principio",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T07_VUELVO_AL_PRINCIPIO.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Reflexiones de Ayer",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T08_REFLEXIONES_DE_AYER.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "El Último Vagón",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T09_EL_ULTIMO_VAGON.html",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Sin Límite ni Fin",
+     "idioma": "ES",
+     "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T10_SIN_LIMITE_NI_FIN.html",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "TP1",
+   "proyecto": "Tambor de Piedra",
+   "titulo": "Raíz de Mar",
+   "version": "",
+   "portada": "/thumbs/tp-raiz-de-mar.jpg",
+   "pagina": "/tambor-de-piedra/raiz-de-mar.html",
+   "spotify": "https://open.spotify.com/album/0nIianlkRh3XjanuVY3k1w",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Obertura",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "El naufragio",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Yurumein",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "La resistencia",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "El exilio",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Tierra nueva",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "El tambor que no se apaga",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Tigüi (danza)",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "La pesca",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Ereba",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "Somos Garínagu",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "Mantra de la playa",
+     "idioma": "ES / GAR",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "TP2",
+   "proyecto": "Tambor de Piedra",
+   "titulo": "Raíz de Piedra",
+   "version": "Trova latinoamericana",
+   "portada": "/thumbs/tp-raiz-de-piedra-trova.jpg",
+   "pagina": "/tambor-de-piedra/raiz-de-piedra.html",
+   "spotify": "https://open.spotify.com/album/4WZYJZtOzvlPO4t6LD3CHO",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Obertura",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Itanipuca e Ilanguipuca",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Los señoríos",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "La Compostura",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Lempira",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "El peñol de Cerquín",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "La traición",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "El Guancasco",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "La cerámica",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Quinientos Años de Maíz",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "Piedra que queda",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "Coda",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "TP3",
+   "proyecto": "Tambor de Piedra",
+   "titulo": "Raíz de Piedra",
+   "version": "Jazz de cámara",
+   "portada": "/thumbs/tp-raiz-de-piedra-jazz.jpg",
+   "pagina": "/tambor-de-piedra/raiz-de-piedra.html",
+   "spotify": "https://open.spotify.com/album/5ttiBkHrbo9PJyKoTBB3KY",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Obertura",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Itanipuca e Ilanguipuca",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Los señoríos",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "La Compostura",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Lempira",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "El peñol de Cerquín",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "La traición",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "El Guancasco",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "La cerámica",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Quinientos Años de Maíz",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "Piedra que queda",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "Coda",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "TP4",
+   "proyecto": "Tambor de Piedra",
+   "titulo": "Raíz de Tierra",
+   "version": "Trova folk latinoamericano",
+   "portada": "/thumbs/tp-raiz-de-tierra-folk.jpg",
+   "pagina": "/tambor-de-piedra/raiz-de-tierra.html",
+   "spotify": "https://open.spotify.com/album/7nUI1n92MvUVxjLwGvbKKg",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Obertura · Niebla sobre Olancho",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "La Sangre de la Selva",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "El Juramento de Ñancahuazú",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Solo Soy Lupe",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "La Frontera del Destino",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Ni un Solo Fusil",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "El Último Abrazo",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Bajo la Lluvia Incesante",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "El Silencio de los Cielos",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Orden de Fuego",
+     "idioma": "ES / EN",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "La Última Guardia",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "Hombres de Humo",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 13,
+     "titulo": "Un Árbol por Tu Nombre",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 14,
+     "titulo": "Coda · El Bosque",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "TP5",
+   "proyecto": "Tambor de Piedra",
+   "titulo": "Raíz de Tierra",
+   "version": "Rock progresivo temprano",
+   "portada": "/thumbs/tp-raiz-de-tierra-rock.jpg",
+   "pagina": "/tambor-de-piedra/raiz-de-tierra.html",
+   "spotify": "https://open.spotify.com/album/2MIdP9PntubaTi8Bvy6n9T",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Obertura · Niebla sobre Olancho",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "La Sangre de la Selva",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "El Juramento de Ñancahuazú",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Solo Soy Lupe",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "La Frontera del Destino",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "Ni un Solo Fusil",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "El Último Abrazo",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Bajo la Lluvia Incesante",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "El Silencio de los Cielos",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "Orden de Fuego",
+     "idioma": "ES / EN",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "La Última Guardia",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "Hombres de Humo",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 13,
+     "titulo": "Un Árbol por Tu Nombre",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 14,
+     "titulo": "Coda · El Bosque",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "R1T",
+   "proyecto": "Relatos de la Otra Honduras",
+   "titulo": "Árboles y Pañuelos",
+   "version": "Trova",
+   "portada": "/thumbs/ro-arboles-y-panuelos-trova.jpg",
+   "pagina": "/otra-honduras/arboles-y-panuelos.html",
+   "spotify": "",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Prólogo (del Compilador)",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Eulogio, la Voz Prestada",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Balas Benditas (1843)",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Gucumatz / Hombres de Maíz",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Interlude",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "La Mano del Mecapalero",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "El Ratón de Fuego",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Cora, Alida, Panchita",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "Entrada a Ilama",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "El Río Infernal",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "La Casa de San José",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "El Ave del Padre",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 13,
+     "titulo": "Cuando el Viento Pasa Lista",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  },
+  {
+   "id": "R1R",
+   "proyecto": "Relatos de la Otra Honduras",
+   "titulo": "Árboles y Pañuelos",
+   "version": "Rock progresivo",
+   "portada": "/thumbs/ro-arboles-y-panuelos-rock.jpg",
+   "pagina": "/otra-honduras/arboles-y-panuelos.html",
+   "spotify": "",
+   "pistas": [
+    {
+     "n": 1,
+     "titulo": "Prólogo (del Compilador)",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 2,
+     "titulo": "Eulogio, la Voz Prestada",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 3,
+     "titulo": "Balas Benditas (1843)",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 4,
+     "titulo": "Gucumatz / Hombres de Maíz",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 5,
+     "titulo": "Interlude",
+     "idioma": "",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 6,
+     "titulo": "La Mano del Mecapalero",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 7,
+     "titulo": "El Ratón de Fuego",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 8,
+     "titulo": "Cora, Alida, Panchita",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 9,
+     "titulo": "Entrada a Ilama",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 10,
+     "titulo": "El Río Infernal",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 11,
+     "titulo": "La Casa de San José",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 12,
+     "titulo": "El Ave del Padre",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    },
+    {
+     "n": 13,
+     "titulo": "Cuando el Viento Pasa Lista",
+     "idioma": "ES",
+     "letra": "",
+     "audio": "",
+     "dur": 0
+    }
+   ]
+  }
+ ],
+ "singles": []
+}

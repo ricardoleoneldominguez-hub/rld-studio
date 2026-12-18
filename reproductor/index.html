@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuchar: álbumes y singles | RLD ENSEMBLE</title>
+  <meta name="description" content="Escucha los álbumes y singles de RLD ENSEMBLE completos en rldstudio.net, sin cuenta ni anuncios: rock, trova y relatos cantados desde Honduras.">
+  <link rel="canonical" href="https://rldstudio.net/reproductor/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="RLD ENSEMBLE">
+  <meta property="og:locale" content="es_HN">
+  <meta property="og:title" content="Escuchar: álbumes y singles | RLD ENSEMBLE">
+  <meta property="og:description" content="Escucha los álbumes y singles de RLD ENSEMBLE completos en rldstudio.net, sin cuenta ni anuncios: rock, trova y relatos cantados desde Honduras.">
+  <meta property="og:url" content="https://rldstudio.net/reproductor/">
+  <meta property="og:image" content="https://rldstudio.net/album1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/nav-menu.css">
+  <link rel="stylesheet" href="/mejoras.css">
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a href="/" class="nav-logo">RLD <span>STUDIO</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="/">Inicio</a></li>
+    <li class="has-sub">
+      <a href="/vista-general.html">Assorted Minds <span class="caret" aria-hidden="true">▾</span></a>
+      <ul class="sub">
+        <li><a href="/vista-general.html">Vista general</a></li>
+        <li><a href="/echoes-farewells.html">Echoes &amp; Farewells</a></li>
+        <li><a href="/cosmic-nights.html">Cosmic Nights</a></li>
+        <li><a href="/inner-landscapes.html">Inner Landscapes</a></li>
+        <li><a href="/horizons.html">New Horizons</a></li>
+        <li><a href="/pictures-and-walls.html">Pictures &amp; Walls</a></li>
+      </ul>
+    </li>
+    <li class="has-sub">
+      <a href="/cronicas-del-anahuac/">Crónicas del Anáhuac <span class="caret" aria-hidden="true">▾</span></a>
+      <ul class="sub">
+        <li><a href="/cronicas-del-anahuac/vista-general.html">Los álbumes</a></li>
+        <li><a href="/cronicas-del-anahuac/anahuac.html">Anáhuac</a></li>
+        <li><a href="/cronicas-del-anahuac/duendes-y-brujas.html">Duendes y Brujas</a></li>
+        <li><a href="/cronicas-del-anahuac/cuentos-de-piratas.html">Cuentos de Piratas</a></li>
+        <li><a href="/cronicas-del-anahuac/trova-suburbana-vol1.html">Trova Suburbana I</a></li>
+        <li><a href="/cronicas-del-anahuac/trova-suburbana-vol2.html">Trova Suburbana II</a></li>
+      </ul>
+    </li>
+    <li class="has-sub">
+      <a href="/tambor-de-piedra/">Tambor de Piedra <span class="caret" aria-hidden="true">▾</span></a>
+      <ul class="sub">
+        <li><a href="/tambor-de-piedra/">La trilogía</a></li>
+        <li><a href="/tambor-de-piedra/raiz-de-mar.html">Raíz de Mar</a></li>
+        <li><a href="/tambor-de-piedra/raiz-de-piedra.html">Raíz de Piedra</a></li>
+        <li><a href="/tambor-de-piedra/raiz-de-tierra.html">Raíz de Tierra</a></li>
+      </ul>
+    </li>
+    <li class="has-sub">
+      <a href="/otra-honduras/">Otra Honduras <span class="caret" aria-hidden="true">▾</span></a>
+      <ul class="sub">
+        <li><a href="/otra-honduras/">Los relatos</a></li>
+        <li><a href="/otra-honduras/arboles-y-panuelos.html">Árboles y Pañuelos</a></li>
+      </ul>
+    </li>
+    <li><a href="/acerca-de.html">Acerca de</a></li>
+    <li><a href="/apoya.html">Apoya</a></li>
+    <li><a href="/contacto.html">Contacto</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navToggle" aria-label="Menú" aria-controls="navLinks" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <script>
+    (function(){var b=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+      if(b&&l)b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o);});})();
+  </script>
+</nav>
+
+<main class="rp-main">
+  <div id="rp-home">
+    <h1 class="rp-h1">Escuchar</h1>
+    <p class="rp-intro">Los álbumes y singles de RLD ENSEMBLE, completos y sin cuenta.</p>
+    <div class="rp-filters" id="rp-filters" role="group" aria-label="Filtrar por proyecto"></div>
+    <ul class="rp-grid" id="rp-grid"></ul>
+    <div id="rp-empty" hidden>
+      <p class="rp-intro" id="rp-empty-t">Muy pronto podrás escuchar los álbumes aquí. Mientras tanto, están en Spotify.</p>
+      <a class="rp-btn main" href="https://open.spotify.com/artist/4WB8BqVCg1rGiYrEBMGKe3" target="_blank" rel="noopener">Abrir Spotify</a>
+    </div>
+  </div>
+  <section class="rp-album" id="rp-album" aria-label="Álbum" hidden></section>
+</main>
+
+<section class="rp-bar" id="rp-bar" aria-label="Reproductor" hidden>
+  <a class="rp-now" id="rp-now" href="#"><img id="rp-cover" src="/thumbs/tp-raiz-de-mar.jpg" alt="" loading="lazy"><div><strong id="rp-title"></strong><span id="rp-sub"></span></div></a>
+  <div class="rp-mid">
+    <div class="rp-ctl">
+      <button type="button" id="rp-shuf" aria-label="Orden aleatorio" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3l4 4-4 4V8h-2.6l-2 2.7-1.3-1.7L13.4 6H17zM3 6h4.6l8 10H17v-3l4 4-4 4v-3h-2.4L6.6 8H3zM3 16h3.6l2-2.6 1.3 1.6L7.6 18H3z"/></svg></button>
+      <button type="button" id="rp-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM19 5v14L9 12z"/></svg></button>
+      <button type="button" id="rp-pp" class="pp" aria-label="Reproducir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      <button type="button" id="rp-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM5 5v14l10-7z"/></svg></button>
+      <button type="button" id="rp-rep" aria-label="Repetir: no" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v3l4-4-4-4v3H5v6h2zM17 17H7v-3l-4 4 4 4v-3h12v-6h-2z"/></svg><span class="one" aria-hidden="true"></span></button>
+    </div>
+    <div class="rp-seek"><span id="rp-t">0:00</span><input type="range" id="rp-seek" min="0" max="1" step="1" value="0" aria-label="Posición en la canción"><span id="rp-d">0:00</span></div>
+  </div>
+  <div class="rp-vol"><button type="button" id="rp-mute" aria-label="Silenciar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9z"/></svg></button><input type="range" id="rp-v" min="0" max="1" step="0.05" value="1" aria-label="Volumen"></div>
+  <div class="rp-msg" id="rp-msg" role="status"></div>
+</section>
+
+<footer class="rp-foot">
+  <div class="footer-platforms">
+    <a href="https://open.spotify.com/artist/4WB8BqVCg1rGiYrEBMGKe3" target="_blank" class="footer-platform" rel="noopener">Spotify</a>
+    <a href="https://www.youtube.com/playlist?list=PL9x1a4Y-b4WFkIY2w9EP1-5nsjQ_xPNNM" target="_blank" class="footer-platform" rel="noopener">YouTube</a>
+    <a href="https://music.youtube.com/search?q=RLD+ENSEMBLE" target="_blank" class="footer-platform" rel="noopener">YouTube Music</a>
+    <a href="https://music.apple.com/search?term=RLD+ENSEMBLE" target="_blank" class="footer-platform" rel="noopener">Apple Music</a>
+    <a href="https://music.amazon.com/search/RLD+ENSEMBLE" target="_blank" class="footer-platform" rel="noopener">Amazon Music</a>
+    <a href="https://www.deezer.com/search/RLD%20ENSEMBLE" target="_blank" class="footer-platform" rel="noopener">Deezer</a>
+  </div>
+  <div class="footer-logo">RLD STUDIO</div>
+  <div class="footer-sub">RLD Ensemble</div>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/vista-general.html">Vista General</a>
+    <a href="/acerca-de.html">Acerca De</a>
+    <a href="/apoya.html">Apoya</a>
+    <a href="/contacto.html">Contacto</a>
+  </div>
+  <div class="footer-copy">somos@rldstudio.net · RLD Studio &copy; 2026</div>
+</footer>
+
+<script src="player.js"></script>
+</body>
+</html>
