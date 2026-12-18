@@ -470,80 +470,80 @@
      "titulo": "Anáhuac Ikal",
      "idioma": "Mixto",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T01_ANAHUAC_IKAL.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T01_ANAHUAC_IKAL.mp3",
+     "dur": 184
     },
     {
      "n": 2,
      "titulo": "Atitlan Ikal Alux",
      "idioma": "Tz'utujil",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T02_ATITLAN_IKAL_ALUX.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T02_ATITLAN_IKAL_ALUX.mp3",
+     "dur": 480
     },
     {
      "n": 3,
      "titulo": "El Viejo: Río y Piedra",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T03_EL_VIEJO_RIO_Y_PIEDRA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T03_EL_VIEJO_RIO_Y_PIEDRA.mp3",
+     "dur": 463
     },
     {
      "n": 4,
      "titulo": "Hasta la Última Nota",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T04_HASTA_LA_ULTIMA_NOTA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T04_HASTA_LA_ULTIMA_NOTA.mp3",
+     "dur": 339
     },
     {
      "n": 5,
      "titulo": "Entre Dos Reinos",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T05_ENTRE_DOS_REINOS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T05_ENTRE_DOS_REINOS.mp3",
+     "dur": 450
     },
     {
      "n": 6,
      "titulo": "Septiembre",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T06_SEPTIEMBRE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T06_SEPTIEMBRE.mp3",
+     "dur": 202
     },
     {
      "n": 7,
      "titulo": "Teotlac Citlali",
      "idioma": "Nahuatl",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T07_TEOTLAC_CITLALI.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T07_TEOTLAC_CITLALI.mp3",
+     "dur": 207
     },
     {
      "n": 8,
      "titulo": "Estrella de la Tarde",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T08_ESTRELLA_DE_LA_TARDE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T08_ESTRELLA_DE_LA_TARDE.mp3",
+     "dur": 229
     },
     {
      "n": 9,
      "titulo": "Lo que el Tiempo Guarda",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T09_LO_QUE_EL_TIEMPO_GUARDA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T09_LO_QUE_EL_TIEMPO_GUARDA.mp3",
+     "dur": 278
     },
     {
      "n": 10,
      "titulo": "Los Hijos del Viento",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA1_T10_LOS_HIJOS_DEL_VIENTO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA1/CA1_T10_LOS_HIJOS_DEL_VIENTO.mp3",
+     "dur": 303
     }
    ]
   },
@@ -561,48 +561,48 @@
      "titulo": "Bruja de Garage Tango",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T01_BRUJA_DE_GARAGE_TANGO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T01_BRUJA_DE_GARAGE_TANGO.mp3",
+     "dur": 277
     },
     {
      "n": 2,
      "titulo": "Mi Amigo el Duende",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T02_MI_AMIGO_EL_DUENDE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T02_MI_AMIGO_EL_DUENDE.mp3",
+     "dur": 177
     },
     {
      "n": 3,
      "titulo": "Mis Ángeles y mis Demonios",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T03_MIS_ANGELES_Y_DEMONIOS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T03_MIS_ANGELES_Y_MIS_DEMONIOS.mp3",
+     "dur": 335
     },
     {
      "n": 4,
      "titulo": "La Noche al Fin...",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T04_LA_NOCHE_AL_FIN.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T04_LA_NOCHE_AL_FIN.mp3",
+     "dur": 293
     },
     {
      "n": 5,
      "titulo": "La Ninfa, el Duende y Yo",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T05_LA_NINFA_EL_DUENDE_Y_YO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T05_LA_NINFA_EL_DUENDE_Y_YO.mp3",
+     "dur": 329
     },
     {
      "n": 6,
      "titulo": "Donde el Musgo Crece",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA2_T06_DONDE_EL_MUSGO_CRECE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA2/CA2_T06_DONDE_EL_MUSGO_CRECE.mp3",
+     "dur": 279
     }
    ]
   },
@@ -620,56 +620,56 @@
      "titulo": "El Último Refugio (Capitanes de la Tormenta)",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T01_EL_ULTIMO_REFUGIO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T01_EL_ULTIMO_REFUGIO_CAPITANES_DE_LA_TORMENTA.mp3",
+     "dur": 350
     },
     {
      "n": 2,
      "titulo": "Horizontes Desconocidos",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T02_HORIZONTES_DESCONOCIDOS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T02_HORIZONTES_DESCONOCIDOS.mp3",
+     "dur": 252
     },
     {
      "n": 3,
      "titulo": "Lluvia",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T03_LLUVIA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T03_LLUVIA.mp3",
+     "dur": 250
     },
     {
      "n": 4,
      "titulo": "Mas Mundos Nuevos",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T04_MAS_MUNDOS_NUEVOS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T04_MAS_MUNDOS_NUEVOS.mp3",
+     "dur": 370
     },
     {
      "n": 5,
      "titulo": "Navegante",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T05_NAVEGANTE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T05_NAVEGANTE.mp3",
+     "dur": 246
     },
     {
      "n": 6,
      "titulo": "Afuera",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T06_AFUERA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T06_AFUERA.mp3",
+     "dur": 250
     },
     {
      "n": 7,
      "titulo": "Jardín de Gente",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA3_T07_JARDIN_DE_GENTE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA3/CA3_T07_JARDIN_DE_GENTE.mp3",
+     "dur": 192
     }
    ]
   },
@@ -687,80 +687,80 @@
      "titulo": "Cafetería Zona 1",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T01_CAFETERIA_ZONA_1.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T01_CAFETERIA_ZONA_1.mp3",
+     "dur": 229
     },
     {
      "n": 2,
      "titulo": "Catedral",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T02_CATEDRAL.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T02_CATEDRAL.mp3",
+     "dur": 221
     },
     {
      "n": 3,
      "titulo": "Cenizas",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T03_CENIZAS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T03_CENIZAS.mp3",
+     "dur": 240
     },
     {
      "n": 4,
      "titulo": "Desde el Principio",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T04_DESDE_EL_PRINCIPIO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T04_DESDE_EL_PRINCIPIO.mp3",
+     "dur": 207
     },
     {
      "n": 5,
      "titulo": "La Tristeza",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T05_LA_TRISTEZA.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T05_LA_TRISTEZA.mp3",
+     "dur": 262
     },
     {
      "n": 6,
      "titulo": "Enigmas",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T06_ENIGMAS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T06_ENIGMAS.mp3",
+     "dur": 230
     },
     {
      "n": 7,
      "titulo": "Espirales",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T07_ESPIRALES.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T07_ESPIRALES.mp3",
+     "dur": 268
     },
     {
      "n": 8,
      "titulo": "Madrugadas (La Hora del Silencio)",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T08_MADRUGADAS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T08_MADRUGADAS_LA_HORA_DEL_SILENCIO.mp3",
+     "dur": 301
     },
     {
      "n": 9,
      "titulo": "Mesa, Polvo, Calle",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T09_MESA_POLVO_CALLE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T09_MESA_POLVO_CALLE.mp3",
+     "dur": 220
     },
     {
      "n": 10,
      "titulo": "Acorde Menor",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA4_T10_ACORDE_MENOR.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA4/CA4_T10_ACORDE_MENOR.mp3",
+     "dur": 304
     }
    ]
   },
@@ -778,80 +778,80 @@
      "titulo": "Un Poco de Todo",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T01_UN_POCO_DE_TODO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T01_UN_POCO_DE_TODO.mp3",
+     "dur": 276
     },
     {
      "n": 2,
      "titulo": "Sueños de Prozac",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T02_SUENOS_DE_PROZAC.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T02_SUENOS_DE_PROZAC.mp3",
+     "dur": 336
     },
     {
      "n": 3,
      "titulo": "Mis Sombras y mi Luz",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T03_MIS_SOMBRAS_Y_MI_LUZ.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T03_MIS_SOMBRAS_Y_MI_LUZ.mp3",
+     "dur": 265
     },
     {
      "n": 4,
      "titulo": "Tinta Invisible",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T04_TINTA_INVISIBLE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T04_TINTA_INVISIBLE.mp3",
+     "dur": 182
     },
     {
      "n": 5,
      "titulo": "Tengo que Dejarte",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T05_TENGO_QUE_DEJARTE.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T05_TENGO_QUE_DEJARTE.mp3",
+     "dur": 527
     },
     {
      "n": 6,
      "titulo": "Vidrios y Espejos",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T06_VIDRIOS_Y_ESPEJOS.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T06_VIDRIOS_Y_ESPEJOS.mp3",
+     "dur": 283
     },
     {
      "n": 7,
      "titulo": "Vuelvo al Principio",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T07_VUELVO_AL_PRINCIPIO.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T07_VUELVO_AL_PRINCIPIO.mp3",
+     "dur": 211
     },
     {
      "n": 8,
      "titulo": "Reflexiones de Ayer",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T08_REFLEXIONES_DE_AYER.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T08_REFLEXIONES_DE_AYER.mp3",
+     "dur": 301
     },
     {
      "n": 9,
      "titulo": "El Último Vagón",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T09_EL_ULTIMO_VAGON.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T09_EL_ULTIMO_VAGON.mp3",
+     "dur": 284
     },
     {
      "n": 10,
      "titulo": "Sin Límite ni Fin",
      "idioma": "ES",
      "letra": "https://ricardoleoneldominguez-hub.github.io/CRONICAS-lirics/CA5_T10_SIN_LIMITE_NI_FIN.html",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-CA/CA5/CA5_T10_SIN_LIMITE_NI_FIN.mp3",
+     "dur": 196
     }
    ]
   },
