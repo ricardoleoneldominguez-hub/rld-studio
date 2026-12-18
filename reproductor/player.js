@@ -3,6 +3,9 @@
 (function () {
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
+  /* Álbumes sin lanzar: se ven en el reproductor como «Próximamente» y no suenan, aunque ya tengan audio en catalogo.json.
+     El día del lanzamiento, quita su código de esta lista. */
+  var PROXIMAMENTE = ['R1T', 'R1R'];
   var COLOR = { 'Assorted Minds': '#e85d04', 'Crónicas del Anáhuac': '#c47a1e', 'Tambor de Piedra': '#7a3b2e', 'Relatos de la Otra Honduras': '#3f5e3a' };
   var ICON = {
     play: 'M8 5v14l11-7z', pause: 'M6 5h4v14H6zM14 5h4v14h-4z',
@@ -29,13 +32,14 @@
     todos = c.albumes.concat({ id: 'singles', proyecto: 'Singles', titulo: 'Singles', version: '', portada: '', pagina: '', spotify: '', pistas: c.singles || [] })
       .filter(function (a) { return a.pistas.length; });
     todos.forEach(function (a) {
+      a.soon = PROXIMAMENTE.indexOf(a.id) >= 0;
       a.pistas.forEach(function (p, i) {
         p.n = p.n || i + 1; p.album = a; p.key = a.id + '-' + pad(p.n);
-        p.cover = p.portada || a.portada; p.url = p.audio && new URL(p.audio, new URL(c.base || './', location.href)).href;
+        p.cover = p.portada || a.portada; p.url = p.audio && !a.soon && new URL(p.audio, new URL(c.base || './', location.href)).href;
       });
       a.portada = a.portada || a.pistas[0].cover;
     });
-    albums = todos.filter(function (a) { return playable(a).length; });
+    albums = todos.filter(function (a) { return a.soon || playable(a).length; });
     $('rp-empty').hidden = !!albums.length;
     var names = ['Todos'].concat(albums.map(function (a) { return a.proyecto; }).filter(function (x, i, l) { return l.indexOf(x) === i; }));
     if (names.length > 2) names.forEach(function (n) {
@@ -54,7 +58,7 @@
     $('rp-grid').replaceChildren.apply($('rp-grid'), albums.filter(function (a) { return filter === 'Todos' || a.proyecto === filter; }).map(function (a) {
       var n = playable(a).length, card = el('a', { className: 'rp-card', href: '#' + a.id },
         el('img', { src: a.portada, alt: '', loading: 'lazy', width: 400, height: 400 }), el('strong', { textContent: a.titulo }),
-        a.version && el('span', { textContent: a.version }), el('span', { textContent: n + (n === 1 ? ' canción' : ' canciones') }));
+        a.version && el('span', { textContent: a.version }), el('span', { textContent: a.soon ? 'Próximamente' : n + (n === 1 ? ' canción' : ' canciones') }));
       card.style.setProperty('--pc', COLOR[a.proyecto] || '#e85d04');
       return el('li', {}, card);
     }));
@@ -73,12 +77,12 @@
     a.pistas.forEach(function (p) {
       var b = el('button', { type: 'button', className: 'rp-play', disabled: !p.url, onclick: function () { if (cur === p) toggle(); else { setQueue(a, p); load(p); play(); } } },
         a.id === 'singles' && p.cover ? el('img', { src: p.cover, alt: '', loading: 'lazy' }) : el('i', { textContent: pad(p.n) }),
-        el('b', { textContent: p.titulo }), el('time', { textContent: p.dur ? fmt(p.dur) : p.url ? '' : 'Próximamente' }));
+        el('b', { textContent: p.titulo }), el('time', { textContent: a.soon ? '' : p.dur ? fmt(p.dur) : p.url ? '' : 'Próximamente' }));
       var row = el('li', { className: 'rp-row' }, b, p.letra && el('a', { href: p.letra, target: '_blank', rel: 'noopener', textContent: 'Letra', 'aria-label': 'Letra de ' + p.titulo }));
       row.dataset.key = p.key; list.append(row);
     });
     var side = el('div', { className: 'rp-side' }, el('img', { src: a.portada, alt: 'Portada de ' + a.titulo, width: 400, height: 400 }),
-      el('div', {}, el('h2', { textContent: a.titulo }), el('p', { textContent: a.id === 'singles' ? 'RLD ENSEMBLE' : a.proyecto + (a.version ? ' · ' + a.version : '') })),
+      el('div', {}, el('h2', { textContent: a.titulo }), el('p', { textContent: a.id === 'singles' ? 'RLD ENSEMBLE' : a.proyecto + (a.version ? ' · ' + a.version : '') }), a.soon && el('p', { textContent: 'Próximamente' })),
       el('div', { className: 'rp-acts' },
         playable(a).length && el('button', { type: 'button', className: 'rp-btn main', textContent: 'Reproducir', onclick: function () { var l = playable(a), p = shuffle ? l[Math.floor(Math.random() * l.length)] : l[0]; setQueue(a, p); load(p); play(); } }),
         a.pagina && el('a', { className: 'rp-btn', href: a.pagina, textContent: 'Ver el álbum' }),
