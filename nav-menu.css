@@ -40,8 +40,15 @@ nav.site-nav .sub a {
 nav.site-nav .sub a:hover { background: var(--panel, rgba(0,0,0,.05)); color: var(--accent); }
 nav.site-nav .sub a.current { color: var(--accent); font-weight: 600; }
 
+/* Portátiles: menú compacto en una sola línea */
+@media (min-width: 1241px) and (max-width: 1439px) {
+  nav.site-nav .nav-links { gap: 0; }
+  nav.site-nav .nav-links > li > a { letter-spacing: .02em; padding: .55rem .5rem; }
+}
+nav.site-nav .nav-links > li > a { white-space: nowrap; }
+
 /* Móvil y tablet: menú hamburguesa */
-@media (max-width: 1180px) {
+@media (max-width: 1240px) {
   nav.site-nav .nav-hamburger { display: flex; }
   nav.site-nav .nav-links {
     display: none; position: absolute; top: 60px; left: 0; right: 0;
