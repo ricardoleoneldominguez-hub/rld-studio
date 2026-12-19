@@ -77,7 +77,7 @@
     a.pistas.forEach(function (p) {
       var b = el('button', { type: 'button', className: 'rp-play', disabled: !p.url, onclick: function () { if (cur === p) toggle(); else { setQueue(a, p); load(p); play(); } } },
         a.id === 'singles' && p.cover ? el('img', { src: p.cover, alt: '', loading: 'lazy' }) : el('i', { textContent: pad(p.n) }),
-        el('b', { textContent: p.titulo }), el('time', { textContent: a.soon ? '' : p.dur ? fmt(p.dur) : p.url ? '' : 'Próximamente' }));
+        el('b', { textContent: p.titulo }), el('time', { textContent: a.soon ? '' : p.dur ? fmt(p.dur) : p.url ? '' : a.spotify ? 'Solo en Spotify' : 'Próximamente' }));
       var row = el('li', { className: 'rp-row' }, b, p.letra && el('a', { href: p.letra, target: '_blank', rel: 'noopener', textContent: 'Letra', 'aria-label': 'Letra de ' + p.titulo }));
       row.dataset.key = p.key; list.append(row);
     });

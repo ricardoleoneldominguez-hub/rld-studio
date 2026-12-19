@@ -869,96 +869,96 @@
      "titulo": "Obertura",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T01_OBERTURA.mp3",
+     "dur": 220
     },
     {
      "n": 2,
      "titulo": "El naufragio",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T02_EL_NAUFRAGIO.mp3",
+     "dur": 280
     },
     {
      "n": 3,
      "titulo": "Yurumein",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T03_YURUMEIN.mp3",
+     "dur": 198
     },
     {
      "n": 4,
      "titulo": "La resistencia",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T04_LA_RESISTENCIA.mp3",
+     "dur": 277
     },
     {
      "n": 5,
      "titulo": "El exilio",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T05_EL_EXILIO.mp3",
+     "dur": 300
     },
     {
      "n": 6,
      "titulo": "Tierra nueva",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T06_TIERRA_NUEVA.mp3",
+     "dur": 258
     },
     {
      "n": 7,
      "titulo": "El tambor que no se apaga",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T07_EL_TAMBOR_QUE_NO_SE_APAGA.mp3",
+     "dur": 271
     },
     {
      "n": 8,
      "titulo": "Tigüi (danza)",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T08_TIGUI_DANZA.mp3",
+     "dur": 182
     },
     {
      "n": 9,
      "titulo": "La pesca",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T09_LA_PESCA.mp3",
+     "dur": 274
     },
     {
      "n": 10,
      "titulo": "Ereba",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T10_EREBA.mp3",
+     "dur": 220
     },
     {
      "n": 11,
      "titulo": "Somos Garínagu",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T11_SOMOS_GARINAGU.mp3",
+     "dur": 258
     },
     {
      "n": 12,
      "titulo": "Mantra de la playa",
      "idioma": "ES / GAR",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP1/TP1_T12_MANTRA_DE_LA_PLAYA.mp3",
+     "dur": 288
     }
    ]
   },
@@ -976,96 +976,96 @@
      "titulo": "Obertura",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T01_OBERTURA.mp3",
+     "dur": 200
     },
     {
      "n": 2,
      "titulo": "Itanipuca e Ilanguipuca",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T02_ITANIPUCA_E_ILANGUIPUCA.mp3",
+     "dur": 219
     },
     {
      "n": 3,
      "titulo": "Los señoríos",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T03_LOS_SENORIOS.mp3",
+     "dur": 205
     },
     {
      "n": 4,
      "titulo": "La Compostura",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T04_LA_COMPOSTURA.mp3",
+     "dur": 228
     },
     {
      "n": 5,
      "titulo": "Lempira",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T05_LEMPIRA.mp3",
+     "dur": 218
     },
     {
      "n": 6,
      "titulo": "El peñol de Cerquín",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T06_EL_PENOL_DE_CERQUIN.mp3",
+     "dur": 209
     },
     {
      "n": 7,
      "titulo": "La traición",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T07_LA_TRAICION.mp3",
+     "dur": 188
     },
     {
      "n": 8,
      "titulo": "El Guancasco",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T08_EL_GUANCASCO.mp3",
+     "dur": 77
     },
     {
      "n": 9,
      "titulo": "La cerámica",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T09_LA_CERAMICA.mp3",
+     "dur": 204
     },
     {
      "n": 10,
      "titulo": "Quinientos Años de Maíz",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T10_QUINIENTOS_ANOS_DE_MAIZ.mp3",
+     "dur": 214
     },
     {
      "n": 11,
      "titulo": "Piedra que queda",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T11_PIEDRA_QUE_QUEDA.mp3",
+     "dur": 236
     },
     {
      "n": 12,
      "titulo": "Coda",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP2/TP2_T12_CODA.mp3",
+     "dur": 236
     }
    ]
   },
@@ -1083,96 +1083,96 @@
      "titulo": "Obertura",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T01_OBERTURA.mp3",
+     "dur": 299
     },
     {
      "n": 2,
      "titulo": "Itanipuca e Ilanguipuca",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T02_ITANIPUCA_E_ILANGUIPUCA.mp3",
+     "dur": 328
     },
     {
      "n": 3,
      "titulo": "Los señoríos",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T03_LOS_SENORIOS.mp3",
+     "dur": 281
     },
     {
      "n": 4,
      "titulo": "La Compostura",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T04_LA_COMPOSTURA.mp3",
+     "dur": 248
     },
     {
      "n": 5,
      "titulo": "Lempira",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T05_LEMPIRA.mp3",
+     "dur": 269
     },
     {
      "n": 6,
      "titulo": "El peñol de Cerquín",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T06_EL_PENOL_DE_CERQUIN.mp3",
+     "dur": 294
     },
     {
      "n": 7,
      "titulo": "La traición",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T07_LA_TRAICION.mp3",
+     "dur": 338
     },
     {
      "n": 8,
      "titulo": "El Guancasco",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T08_EL_GUANCASCO.mp3",
+     "dur": 132
     },
     {
      "n": 9,
      "titulo": "La cerámica",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T09_LA_CERAMICA.mp3",
+     "dur": 273
     },
     {
      "n": 10,
      "titulo": "Quinientos Años de Maíz",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T10_QUINIENTOS_ANOS_DE_MAIZ.mp3",
+     "dur": 297
     },
     {
      "n": 11,
      "titulo": "Piedra que queda",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T11_PIEDRA_QUE_QUEDA.mp3",
+     "dur": 249
     },
     {
      "n": 12,
      "titulo": "Coda",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP3/TP3_T12_CODA.mp3",
+     "dur": 175
     }
    ]
   },
@@ -1190,112 +1190,112 @@
      "titulo": "Obertura · Niebla sobre Olancho",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T01_OBERTURA_NIEBLA_SOBRE_OLANCHO.mp3",
+     "dur": 197
     },
     {
      "n": 2,
      "titulo": "La Sangre de la Selva",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T02_LA_SANGRE_DE_LA_SELVA.mp3",
+     "dur": 228
     },
     {
      "n": 3,
      "titulo": "El Juramento de Ñancahuazú",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T03_EL_JURAMENTO_DE_NANCAHUAZU.mp3",
+     "dur": 275
     },
     {
      "n": 4,
      "titulo": "Solo Soy Lupe",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T04_SOLO_SOY_LUPE.mp3",
+     "dur": 267
     },
     {
      "n": 5,
      "titulo": "La Frontera del Destino",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T05_LA_FRONTERA_DEL_DESTINO.mp3",
+     "dur": 273
     },
     {
      "n": 6,
      "titulo": "Ni un Solo Fusil",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T06_NI_UN_SOLO_FUSIL.mp3",
+     "dur": 213
     },
     {
      "n": 7,
      "titulo": "El Último Abrazo",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T07_EL_ULTIMO_ABRAZO.mp3",
+     "dur": 266
     },
     {
      "n": 8,
      "titulo": "Bajo la Lluvia Incesante",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T08_BAJO_LA_LLUVIA_INCESANTE.mp3",
+     "dur": 288
     },
     {
      "n": 9,
      "titulo": "El Silencio de los Cielos",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T09_EL_SILENCIO_DE_LOS_CIELOS.mp3",
+     "dur": 302
     },
     {
      "n": 10,
      "titulo": "Orden de Fuego",
      "idioma": "ES / EN",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T10_ORDEN_DE_FUEGO.mp3",
+     "dur": 238
     },
     {
      "n": 11,
      "titulo": "La Última Guardia",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T11_LA_ULTIMA_GUARDIA.mp3",
+     "dur": 327
     },
     {
      "n": 12,
      "titulo": "Hombres de Humo",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T12_HOMBRES_DE_HUMO.mp3",
+     "dur": 346
     },
     {
      "n": 13,
      "titulo": "Un Árbol por Tu Nombre",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T13_UN_ARBOL_POR_TU_NOMBRE.mp3",
+     "dur": 207
     },
     {
      "n": 14,
      "titulo": "Coda · El Bosque",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP4/TP4_T14_CODA_EL_BOSQUE.mp3",
+     "dur": 250
     }
    ]
   },
