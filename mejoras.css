@@ -68,3 +68,9 @@ img { max-width: 100%; height: auto; }
 
 /* táctil logo: el logo del menú también llega a 44px */
 nav .nav-logo { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Móvil: los botones largos pasan a dos líneas en vez de salirse de la pantalla */
+@media (max-width: 480px) {
+  .vbtn { white-space: normal; max-width: 100%; box-sizing: border-box; text-align: center; }
+  div:has(> .btn-secondary + .btn-secondary) { flex-wrap: wrap; gap: .5rem; }
+}
