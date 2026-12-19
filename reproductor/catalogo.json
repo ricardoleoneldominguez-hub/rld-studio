@@ -1064,8 +1064,8 @@
      "titulo": "Coda",
      "idioma": "",
      "letra": "",
-     "audio": "RLD-audio-TP/TP2/TP2_T12_CODA.mp3",
-     "dur": 236
+     "audio": "",
+     "dur": 0
     }
    ]
   },
@@ -1313,112 +1313,112 @@
      "titulo": "Obertura · Niebla sobre Olancho",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T01_OBERTURA_NIEBLA_SOBRE_OLANCHO.mp3",
+     "dur": 230
     },
     {
      "n": 2,
      "titulo": "La Sangre de la Selva",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T02_LA_SANGRE_DE_LA_SELVA.mp3",
+     "dur": 273
     },
     {
      "n": 3,
      "titulo": "El Juramento de Ñancahuazú",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T03_EL_JURAMENTO_DE_NANCAHUAZU.mp3",
+     "dur": 349
     },
     {
      "n": 4,
      "titulo": "Solo Soy Lupe",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T04_SOLO_SOY_LUPE.mp3",
+     "dur": 348
     },
     {
      "n": 5,
      "titulo": "La Frontera del Destino",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T05_LA_FRONTERA_DEL_DESTINO.mp3",
+     "dur": 378
     },
     {
      "n": 6,
      "titulo": "Ni un Solo Fusil",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T06_NI_UN_SOLO_FUSIL.mp3",
+     "dur": 324
     },
     {
      "n": 7,
      "titulo": "El Último Abrazo",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T07_EL_ULTIMO_ABRAZO.mp3",
+     "dur": 324
     },
     {
      "n": 8,
      "titulo": "Bajo la Lluvia Incesante",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T08_BAJO_LA_LLUVIA_INCESANTE.mp3",
+     "dur": 404
     },
     {
      "n": 9,
      "titulo": "El Silencio de los Cielos",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T09_EL_SILENCIO_DE_LOS_CIELOS.mp3",
+     "dur": 432
     },
     {
      "n": 10,
      "titulo": "Orden de Fuego",
      "idioma": "ES / EN",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T10_ORDEN_DE_FUEGO.mp3",
+     "dur": 293
     },
     {
      "n": 11,
      "titulo": "La Última Guardia",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T11_LA_ULTIMA_GUARDIA.mp3",
+     "dur": 348
     },
     {
      "n": 12,
      "titulo": "Hombres de Humo",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T12_HOMBRES_DE_HUMO.mp3",
+     "dur": 374
     },
     {
      "n": 13,
      "titulo": "Un Árbol por Tu Nombre",
      "idioma": "ES",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T13_UN_ARBOL_POR_TU_NOMBRE.mp3",
+     "dur": 378
     },
     {
      "n": 14,
      "titulo": "Coda · El Bosque",
      "idioma": "",
      "letra": "",
-     "audio": "",
-     "dur": 0
+     "audio": "RLD-audio-TP/TP5/TP5_T14_CODA_EL_BOSQUE.mp3",
+     "dur": 273
     }
    ]
   },
